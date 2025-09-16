@@ -4,7 +4,7 @@ export default function Home() {
   return (
     <div className="flex flex-col items-center justify-center gap-6">
       <h1 className="text-3xl font-bold text-blue-600">
-        Welcome to Falak’s Clean Project ✨
+        Welcome to Falak’s Clean Project .
       </h1>
       <p className="text-gray-700 text-lg">
         This is a simple Next.js + Tailwind setup.
